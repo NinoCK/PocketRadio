@@ -1,0 +1,23 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing secrets — never commit these
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Built APKs (distributed separately, not versioned)
+release/
+
+# Agent worktrees
+.claude/worktrees/

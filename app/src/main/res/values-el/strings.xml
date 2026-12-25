@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_pinned">Αγαπημένα</string>
+    <string name="pins_empty">Πατήστε την πινέζα δίπλα σε έναν σταθμό για να τον έχετε εδώ πάνω.</string>
+    <string name="section_greek">Ελληνική μουσική</string>
+    <string name="section_international">Ξένη μουσική</string>
+    <string name="section_talk">Ενημέρωση και σπορ</string>
+    <string name="pin">Προσθήκη στα αγαπημένα: %1$s</string>
+    <string name="unpin">Αφαίρεση από τα αγαπημένα: %1$s</string>
+    <string name="pinned">Μπήκε στα αγαπημένα: %1$s</string>
+    <string name="unpinned">Βγήκε από τα αγαπημένα: %1$s</string>
+    <string name="undo">Αναίρεση</string>
+    <string name="play">Αναπαραγωγή</string>
+    <string name="pause">Παύση</string>
+    <string name="previous">Προηγούμενος σταθμός</string>
+    <string name="next">Επόμενος σταθμός</string>
+    <string name="status_playing">Παίζει τώρα</string>
+    <string name="status_connecting">Σύνδεση…</string>
+    <string name="status_retrying">Ξαναπροσπαθεί…</string>
+    <string name="status_paused">Έτοιμο</string>
+    <string name="status_tuning">Αφήστε για να παίξει</string>
+    <string name="status_failed">Δεν απαντά</string>
+    <string name="status_offline">Δεν υπάρχει ίντερνετ</string>
+    <string name="detail_paused">Πατήστε το μεγάλο κουμπί</string>
+    <string name="detail_failed">Δοκιμάστε άλλον σταθμό</string>
+    <string name="detail_offline">Ελέγξτε το Wi-Fi ή τα δεδομένα</string>
+</resources>
