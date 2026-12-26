@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">PocketRadio</string>
+    <!-- The name under the app's icon: short, so searching an app drawer finds it by it. -->
+    <string name="icon_label" translatable="false">Radio</string>
     <string name="section_pinned">Favourites</string>
     <string name="pins_empty">Tap the pin next to a station to keep it up here.</string>
     <string name="section_greek">Greek music</string>
